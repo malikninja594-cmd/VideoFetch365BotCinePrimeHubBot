@@ -31,7 +31,7 @@ MOVIE_DATA = {
     },
     "12th fail": {
         "poster": "https://m.media-amazon.com/images/M/MV5BNDQwNDhlN2UtYjIyZi00N2EzLThmYjUtNTRmNzkzZGE0YWFmXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
-        "link": "https://terabox.com/s/2def123...",
+        "link": "https://1024terabox.com/s/1lnb3OSV18vE-zM1HcZD_og",
         "caption": "🎬 **12th Fail (2023)**\n\nRestart! Ek bahut hi inspirational kahani."
     },
     "animal": {
