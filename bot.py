@@ -36,7 +36,7 @@ MOVIE_DATA = {
     },
     "animal": {
         "poster": "https://m.media-amazon.com/images/M/MV5BNGViM2M4NmUtYWQwMi00NTE4LTkwNDMtMTNlNWY3ZTU1YWNlXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_.jpg",
-        "link": "https://terabox.com/s/3ghi456...",
+        "link": "https://1024terabox.com/s/1Lcs5QglxZmPT5-5Lkmgefg",
         "caption": "🎬 **Animal (2023)**\n\nAction aur drama se bharpoor."
     }
 }
