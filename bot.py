@@ -26,18 +26,53 @@ bot = telebot.TeleBot("8374002884:AAFjdvMV4ni31ks9IAKmJWkvaR3fE0n3Anc")
 MOVIE_DATA = {
     "kalki 2898 ad": {
         "poster": "https://m.media-amazon.com/images/M/MV5BMjA5OTExMzgtOTI5Zi00Mjk1LTgzNmUtNmFiNTA0OWRiMDU1XkEyXkFqcGdeQXVyMTE0MzY0NjE1._V1_.jpg", 
-        "link": "https://terabox.com/s/1abcxyz...",
-        "caption": "🎬 **Kalki 2898 AD (2026)**\n\nEk zabardast sci-fi action movie."
+        "link": "https://1024terabox.com/s/1qltCvqJLP-NiwACOdUiK4Q",
+        "caption": "🎬 **Kalki 2898 AD (2026)**\n\nPrabhas aur Amitabh Bachchan ki epic sci-fi action movie."
     },
     "12th fail": {
         "poster": "https://m.media-amazon.com/images/M/MV5BNDQwNDhlN2UtYjIyZi00N2EzLThmYjUtNTRmNzkzZGE0YWFmXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
-        "link": "https://1024terabox.com/s/1lnb3OSV18vE-zM1HcZD_og",
-        "caption": "🎬 **12th Fail (2023)**\n\nRestart! Ek bahut hi inspirational kahani."
+        "link": "https://1024terabox.com/s/1qltCvqJLP-NiwACOdUiK4Q",
+        "caption": "🎬 **12th Fail (2023)**\n\nRestart! Manoj Kumar Sharma ki bahut hi inspirational UPSC journey."
     },
     "animal": {
         "poster": "https://m.media-amazon.com/images/M/MV5BNGViM2M4NmUtYWQwMi00NTE4LTkwNDMtMTNlNWY3ZTU1YWNlXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_.jpg",
         "link": "https://1024terabox.com/s/1Lcs5QglxZmPT5-5Lkmgefg",
-        "caption": "🎬 **Animal (2023)**\n\nAction aur drama se bharpoor."
+        "caption": "🎬 **Animal (2023)**\n\nRanbir Kapoor ka khatarnak action aur intense drama."
+    },
+    "jawan": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BOWI5YTUxOWEtZmRiZS00ZmQxLWE2NzctYTRiODA2NzE1ZjczXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://1024terabox.com/s/1sPwqnB8nCfS93_Z5lJLW6Q",
+        "caption": "🎬 **Jawan (2023)**\n\nShah Rukh Khan ka mass action aur ek powerful social message."
+    },
+    "kgf chapter 2": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzMwMTAwODItMDZjMC00ZWJjLThiYmItYTNmYjBhYTUyYWNlXkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_FMjpg_UX1000_.jpg",
+        "link": "https://terasharefile.com/s/1p5T6w0rWZKhOwDb1LCPm2A",
+        "caption": "🎬 **KGF: Chapter 2 (2022)**\n\nRocky Bhai ki kahani ka sabse dhamakedar hissa. Action packed!"
+    },
+    "rrr": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BODUwNDNjYzctODUxNDAwNTI0MTA3NC00Mjk0MTY@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://terasharefile.com/s/1E697gDEM9xlG2drF1yR0hg",
+        "caption": "🎬 **RRR (2022)**\n\nRam Charan aur Jr NTR ki dosti aur British rule ke khilaf bagawat."
+    },
+    "dangal": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://1024terabox.com/s/1QB82aUe0Xhn_jd7_v1GcWw",
+        "caption": "🎬 **Dangal (2016)**\n\nMahavir Singh Phogat aur unki betiyon ki gold medal jeetne ki sachhi kahani."
+    },
+    "3 idiots": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTkyOGVjMGEtNmQzZi00NzFlLTlhOWQtODYyMDc2ZGJmYzFhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://teraboxlink.com/s/1DRVYf0mBo6T1wlzjL1Yrbw",
+        "caption": "🎬 **3 Idiots (2009)**\n\nAll is well! Dosti aur education system par ek behtareen comedy-drama."
+    },
+    "pk": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTYzOTE2NjkxN15BMl5BanBnXkFtZTgwMDgzMTg0MzE@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://1024terabox.com/s/1QmH5lTgB5RWCOSgF0NYypg",
+        "caption": "🎬 **PK (2014)**\n\nEk alien jo earth par aakar bhagwan aur dharam ke baare mein sawal poochta hai."
+    },
+    "super 30": {
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjQwNzIwODgwNV5BMl5BanBnXkFtZTgwMDcwNjI2NzM@._V1_FMjpg_UX1000_.jpg",
+        "link": "https://terafileshare.com/s/1sX6V0jHwxg0yFExhLRedzg",
+        "caption": "🎬 **Super 30 (2019)**\n\nAnand Kumar ki kahani jo gareeb bachhon ko IIT ke liye taiyar karte hain."
     }
 }
 # ==========================================
